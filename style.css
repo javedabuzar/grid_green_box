@@ -1,0 +1,33 @@
+body{
+    background:#eeeeee;
+    font-family:Arial;
+    text-align:center;
+}
+
+h2{
+    margin:40px 0;
+    color:#777;
+    font-weight:300;
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    display:grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-auto-rows: 50px;
+    gap:15px;
+}
+
+.box{
+    background:#7fc400;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:18px;
+}
+
+.small{
+    font-size:14px;
+}
